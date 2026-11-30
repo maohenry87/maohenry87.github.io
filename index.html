@@ -390,7 +390,7 @@
       <button onclick="showList()" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
         <img src="images/icon-guide.webp" class="w-8 h-8 rounded-full object-cover" alt="海布里之王">
       </button>
-      <a href="https://discord.gg/fgKBzZmFHa" target="_blank" rel="noopener noreferrer" class="font-bold text-white text-lg tracking-tight hover:opacity-80 transition-opacity">海布里之王</a>
+      <span class="font-bold text-white text-lg tracking-tight">海布里之王</span>
     </div>
     <div class="flex items-center gap-3">
       <div style="position:relative;">
@@ -406,7 +406,7 @@
       </div>
       <div class="inline-flex items-center gap-2 bg-yellow-400 text-yellow-900 text-xs font-semibold px-3 py-1 rounded-full badge-pulse">
         <span class="w-1.5 h-1.5 rounded-full bg-yellow-700 opacity-70 inline-block"></span>
-        2026年9月活动进行中
+        2026年12月活动进行中
       </div>
     </div>
   </div>
@@ -493,13 +493,20 @@
           <h3 class="text-base font-bold text-orange-400 tracking-tight mb-1">📍 在内地可开</h3>
           <p class="text-sm text-gray-400">无需出境，使用 VPN 即可完成开户</p>
         </div>
-        <div class="flex flex-wrap gap-2 mb-5">
-          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300">★ 复星证券 · 终身免佣</span>
-          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300">★ 腾达证券 · 终身免佣，长桥系统</span>
-          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-violet-500/15 border border-violet-400/30 text-violet-400">致富证券 · 老牌港资券商</span>
-          <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-300">BIT · 稳定币入金，无需港卡</span>
+        <div class="mb-8">
+          <h4 class="text-sm font-semibold text-gray-300 mb-3">香港/新加坡券商</h4>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300">★ 复星证券 · 终身免佣</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300">★ 腾达证券 · 终身免佣，长桥系统</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-violet-500/15 border border-violet-400/30 text-violet-400">致富证券 · 老牌港资券商</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-300">BIT · 稳定币入金，无需港卡</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5" id="grid-mainland"></div>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5" id="grid-mainland"></div>
+        <div>
+          <h4 class="text-sm font-semibold text-gray-300 mb-4">美国券商</h4>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5" id="grid-us-broker"></div>
+        </div>
       </div>
 
       <!-- 赴港澳可开 -->
@@ -646,14 +653,7 @@
         </div>
         <h2 class="text-xl font-extrabold text-white tracking-tight">联系我们 · 获取最新资讯</h2>
       </div>
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 justify-items-center mb-10">
-        <div class="flex flex-col items-center gap-3">
-          <img src="images/qr-official.webp" class="w-36 h-36 rounded-2xl object-cover" alt="公众号二维码" loading="lazy">
-          <div class="text-center">
-            <div class="font-semibold text-white">公众号</div>
-            <div class="text-sm text-gray-400">华尔街财富通</div>
-          </div>
-        </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 justify-items-center mb-10">
         <div class="flex flex-col items-center gap-3">
           <img src="images/qr-wechat.webp" class="w-36 h-36 rounded-2xl object-cover" alt="微信二维码" loading="lazy">
           <div class="text-center">
@@ -668,27 +668,20 @@
           </div>
         </div>
         <div class="flex flex-col items-center gap-3">
-          <img src="images/qr-telegram.webp" class="w-36 h-36 rounded-2xl object-cover" alt="Telegram 群二维码" loading="lazy">
+          <img src="images/qr-telegram1.webp" class="w-36 h-36 rounded-2xl object-cover" alt="Telegram 群二维码" loading="lazy">
           <div class="text-center">
             <div class="font-semibold text-white">Telegram</div>
-            <a href="https://t.me/+YsZcpuE2zjw1OTll" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">点击加入 →</a>
-          </div>
-        </div>
-        <div class="flex flex-col items-center gap-3">
-          <img src="images/qr-discord.webp" class="w-36 h-36 rounded-2xl object-cover" alt="Discord 群二维码" loading="lazy">
-          <div class="text-center">
-            <div class="font-semibold text-white">Discord</div>
-            <a href="https://discord.gg/fgKBzZmFHa" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">点击加入 →</a>
+            <a href="https://t.me/+wb6wDYZmT3xhNmNk" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">点击加入 →</a>
           </div>
         </div>
         <div class="flex flex-col items-center gap-3">
           <img src="images/icon-x.webp" class="w-36 h-36 rounded-2xl object-cover" alt="X (Twitter)" loading="lazy" style="filter: invert(1)">
           <div class="text-center">
             <div class="font-semibold text-white">X (Twitter)</div>
-            <div class="text-sm text-gray-400 mb-1">@maonani88</div>
+            <div class="text-sm text-gray-400 mb-1">@MaoHenry77040</div>
             <div class="flex flex-col gap-1">
-              <a href="https://x.com/i/chat/group_join/g2062081846226395460/DfKsaGURbm" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">加入群聊 →</a>
-              <a href="https://x.com/maonani88?s=21" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">关注主页 →</a>
+              <a href="https://x.com/i/chat/group_join/g2127428417239081011/M4NYS0vAF3" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">加入群聊 →</a>
+              <a href="https://x.com/MaoHenry77040" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-400 hover:text-blue-300 transition-colors">关注主页 →</a>
             </div>
           </div>
         </div>
@@ -792,7 +785,7 @@
         <img src="images/huameiwgk.webp" class="w-[80%] mx-auto rounded-2xl" alt="华美银行无港卡通道">
       </div>
     </div>
-    <div>
+    <div id="d-bank-cons-section">
       <h3 id="d-cons-label" class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-3">⚠️ 缺点</h3>
       <div id="d-cons" class="bg-red-900/20 border border-red-800/50 rounded-2xl p-5 space-y-2 text-sm text-gray-300 leading-relaxed"></div>
     </div>
@@ -955,11 +948,20 @@
     </div>
   </div>
 
+  <!-- iFAST专属：重点提醒（立即申请上方） -->
+  <div id="d-ifast-tips-before-link" style="display:none;" class="mb-6">
+    <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-3">⚠️ 重点提醒</h3>
+    <div id="d-ifast-tips-content" class="bg-red-50 border border-red-200 rounded-2xl p-5 text-sm text-red-800 leading-relaxed"></div>
+  </div>
+
   <!-- 底部开户按钮 — 兜底 -->
   <a id="d-link" href="#" target="_blank" rel="noopener noreferrer"
      class="block text-center text-white font-bold py-4 rounded-2xl text-base transition-colors mb-6">
     立即开户 →
   </a>
+
+  <!-- Wise/iFAST专属：查看开户教程（立即申请下方） -->
+  <div id="d-online-tutorial-after-link" style="display:none;" class="mb-6"></div>
 
 </div><!-- /detail-view -->
 
@@ -971,14 +973,14 @@ const brokers = [
   // ---------- 内地身份 ----------
   {
     id: 'ibkr-mainland',
-    group: 'mainland',
+    group: 'us-broker',
     name: '盈透证券 IBKR',
     tag: '全球最大互联网券商 · 境外投资必开',
     icon: 'images/icon-ibkr.webp',
     iconBg: 'bg-red-50',
     iconColor: 'text-red-700',
     btnColor: 'bg-red-700 hover:bg-red-800',
-    link: 'https://ibkr.com/referral/zhongqiang110',
+    link: 'https://ibkr.com/referral/xuelei587',
     code: '',
     poster: 'images/transfer.webp',
     perks: [
@@ -988,12 +990,12 @@ const brokers = [
       '换汇实时汇率，可交易全球市场',
       '美国手续费最低0.35刀/笔',
     ],
-    conditions: '开户要求(本渠道)\n年龄大于22周岁\n港澳通行证或护照\n有香港银行账户或其他海外银行\n最低入金5000美元或者等值港币',
     tutorial: [
       '① 添加微信获取"开户证明"（需付费，不成功退款）',
       '② 按照开户指引完成开户申请',
-      '③ 提交开户申请，等待审核（1-3 个工作日）',
-      '④ 审核通过后入金，即可享受本月开户奖励（入金 1 万 HKD 起）',
+      '③ 提交开户申请，等待审核',
+      '④ 审核通过后入金，首年内入金每 300 美元赠 1 美元 IBKR 股票，最高可返 1000 美元',
+      '⑤ 推荐开户 1 个月内入金 1 万美元以上，盈透青睐高价值客户',
     ],
   },
   {
@@ -1100,7 +1102,7 @@ const brokers = [
     btnColor: 'bg-blue-600 hover:bg-blue-700',
     link: 'https://bit.bshareweb.com/newRegister/cn?invite_code=3EJXZE',
     code: '3EJXZE',
-    poster: ['images/bit-poster-1.webp', 'images/bit-poster-2.webp'],
+    poster: 'images/bit12.webp',
     perks: [
       '终身0佣金，平台费仅 $0.005/股',
       '无CRS信息交换',
@@ -1115,15 +1117,9 @@ const brokers = [
       '④ 完成【基础认证】【进阶认证】【美股认证】三项认证（见下方开户指引图）',
       '⑤ 入金方式：普通用户走海外电汇入金，一般 2-5 个工作日到账；大额出入金（≥5万U）可走 OTC（见下方入金说明图）',
     ],
-    downloadLinks: {
-      ios: 'https://apps.apple.com/app/matrixport-crypto-investment/id1493498591',
-      android: 'https://static.matrixportx.com/prd/apk/matrixport.apk',
-      googlePlay: 'https://play.google.com/store/apps/details?id=com.matrixport.app',
-    },
     guideImage: 'images/bit-guide.webp',
     incomeImage: 'images/bit-income.webp',
-    telegramGroup: 'https://t.me/+fHXkEKrtdvNjODc1',
-    discordGroup: 'https://discord.gg/pAkcvearK',
+    telegramGroup: 'https://t.me/+wb6wDYZmT3xhNmNk',
     targetUsers: [
       '老虎/富途/长桥等平台用户寻找备选方案',
       '持有稳定币的Crypto玩家，快速买真实美股',
@@ -1132,10 +1128,27 @@ const brokers = [
     ],
   },
   {
-    id: 'bbae',
+    id: 'huatai-global',
     group: 'mainland',
+    name: '华泰漲樂全球通',
+    tag: '华泰国际 · 港美股交易 · 0佣金0平台费',
+    icon: 'images/icon-huatai.webp',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-blue-600',
+    btnColor: 'bg-blue-600 hover:bg-blue-700',
+    link: 'https://www.htsc.com.hk/',
+    poster: '',
+    tutorial: [
+      '① 添加微信获取"开户证明"（需付费，不成功退款）',
+      '② 按照开户指引完成开户申请',
+      '③ 提交开户申请，等待审核（1-3 个工作日）',
+    ],
+  },
+  {
+    id: 'bbae',
+    group: 'us-broker',
     name: 'BBAE（必贝证券）',
-    tag: '美国持牌 · 免佣 · 免CRS',
+    tag: '美国持牌 · 免CRS',
     icon: 'images/icon-bbae.webp',
     iconBg: 'bg-blue-50',
     iconColor: 'text-blue-500',
@@ -1143,7 +1156,6 @@ const brokers = [
     link: 'https://landing.bbae.com/m/h5/new-user-reward-v4?lang=zh-CN&f=invite&referral=ste2ui72x',
     code: 'ste2ui72x',
     poster: '',
-    articleLink: 'https://jm5p1e842p.feishu.cn/wiki/KhbrwdmZAi9Z1lk9Hl0cMwRpnEb?from=from_copylink',
     tutorial: [
       '① 点击下方「立即开户」按钮，跳转官方开户界面',
       '② 完成手机号注册',
@@ -1151,6 +1163,43 @@ const brokers = [
       '④ 按照开户指引完成开户申请',
       '⑤ 提交开户申请，等待审核（1-3 个工作日）',
       '⑥ 审核通过后入金，即可享受本月开户奖励（入金 1 万 HKD 起）',
+    ],
+  },
+  {
+    id: 'tiger-us',
+    group: 'us-broker',
+    name: '老虎证券 美国',
+    tag: 'Tiger Brokers · 美国券商 · 美股交易',
+    icon: 'images/icon-tiger.webp',
+    iconBg: 'bg-amber-50',
+    iconColor: '',
+    btnColor: 'bg-amber-500 hover:bg-amber-600',
+    link: 'https://www.tigersecurities.com/signup?source=inner&invite=yury3288',
+    code: 'yury3288',
+    poster: '',
+    tutorial: [
+      '① 添加微信获取"开户证明"（需付费，不成功退款）',
+      '② 按照开户指引完成开户申请',
+      '③ 提交开户申请，等待审核',
+      '④ 审核通过后入金，即可享受本月开户奖励',
+    ],
+  },
+  {
+    id: 'firstrade',
+    group: 'us-broker',
+    name: 'Firstrade（第一证券）',
+    tag: '美国持牌 · 中文服务 · 0佣金0平台费0期权费',
+    icon: 'images/icon-firstrade.webp',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-blue-800',
+    btnColor: 'bg-blue-800 hover:bg-blue-900',
+    link: 'https://www.firstrade.com/',
+    poster: '',
+    tutorial: [
+      '① 点击下方「立即开户」按钮，跳转 Firstrade 官方开户界面',
+      '② 按页面提示填写个人资料并上传所需身份证明文件',
+      '③ 确认信息无误后提交开户申请，等待审核',
+      '④ 审核通过后，按照官方指引完成入金',
     ],
   },
   {
@@ -1337,7 +1386,7 @@ const brokers = [
   {
     id: 'tiger-hk',
     group: 'hk-broker',
-    name: '老虎证券',
+    name: '老虎证券 香港',
     tag: 'Tiger Brokers · 小米背景 · 美股打新',
     icon: 'images/icon-tiger.webp',
     iconBg: 'bg-amber-50',
@@ -1346,6 +1395,7 @@ const brokers = [
     link: 'https://www.tigersecurities.com/signup?source=inner&invite=yury3288',
     code: 'yury3288',
     statusNote: '老虎证券仅限海外身份（香港/新加坡等境外证件）开户，大陆身份不可开。当前暂停入金，恢复后入金留存 60 天可领奖励。',
+    tips: '添加微信，获取香港面签攻略',
     poster: '',
     tutorial: [
       '① 点击下方「立即开户」按钮，跳转官方开户界面',
@@ -1353,7 +1403,7 @@ const brokers = [
       '③ 添加微信获取"开户证明"',
       '④ 按照开户指引完成开户申请',
       '⑤ 提交开户申请，等待审核（1-3 个工作日）',
-      '⑥ 审核通过后入金，即可享受本月开户奖励（入金 1 万 HKD 起）',
+      '⑥ 去香港线下面签，绑卡即可开户成功',
     ],
   },
   {
@@ -1578,7 +1628,7 @@ const banks = [
     link: 'https://wise.com/invite/ahpc/xueleiw1',
     desc: 'Wise（原 TransferWise）是全球领先的跨境汇款和多币种账户平台，支持 50+ 种货币，汇率透明、手续费极低。开户后可获得多国银行账号（港币、人民币、美元、英镑、欧元、新加坡币等），方便接收海外资金、给券商入金、以及日常跨境消费。\n\n⚠️ <strong style="color: #dc2626; font-weight: 600;">港币/美元/欧元/英镑等账户都是个人账户，含金量极高，跨境人士必开账户</strong>',
     articleLink: 'https://dabaiketang.com/wise-china-account-guide/',
-    tips: '1.Wise开户证件一定使用身份证，否则无港币账户，功能大大减弱；\n2.Wise开户名字一定用拼音，否则和境外银行卡名字不一致，转账失败。',
+    tips: '1.Wise开户证件一定使用身份证，否则无港币账户，功能大大减弱；\n2.Wise开户名字一定用拼音，否则和境外银行卡名字不一致，转账失败。\n3.请使用立即申请链接进行注册，获取奖励。',
   },
   {
     id: 'ifast',
@@ -1593,6 +1643,7 @@ const banks = [
     code: 'JMDYUVNLU5',
     desc: 'iFAST Global Bank 是一家总部位于英国的数字银行，受英国 FCA 监管，提供英镑、美元、欧元等多币种账户。开户全程线上完成，无需出境，支持向港美股券商入金，是跨境资金管理的实用工具。',
     articleLink: 'https://dabaiketang.com/ifast-bank-account-opening-guide/',
+    tips: '请使用立即申请链接进行注册，获取奖励。',
   },
   {
     id: 'pandaremit',
@@ -1736,8 +1787,30 @@ const banks = [
     cons: [
       '💵 美元电汇入金每笔手续费10刀',
     ],
-    conditions: '1. 护照照片、身份证照片（视频面签时需原件）\n2. 地址证明（身份证、银行账单、信用卡账单、水电账单、驾照等，其中一种即可）\n3. 资产证明（存款证明、基金持仓、券商月结单等）：限时可免资产证明，免费升级VIP渠道；',
+    conditions: '1. 护照照片、身份证照片（视频面签时需原件）\n2. 地址证明（身份证、银行账单、信用卡账单、水电账单、驾照等，其中一种即可）\n3. 资产证明（存款证明、基金持仓、券商月结单等）：限时可免资产证明，免费升级VIP渠道；\n4. 开户费用 + 材料邮寄费用',
     location: '• 提交资料预审 → 支付办理费 → 银行经理审核\n→ 预约视频面签 → 银行终审下户 → 入金激活\n• 视频开户地点不限',
+    time: '约 2-3 周',
+  },
+  {
+    id: 'scb-sg',
+    category: 'usbank',
+    name: '渣打银行 新加坡',
+    tag: 'Standard Chartered SG · 内地见证 · 纯外资',
+    icon: 'images/icon-zhadasg.webp',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-blue-600',
+    btnColor: 'bg-blue-600 hover:bg-blue-700',
+    link: 'https://www.sc.com/sg/',
+    desc: '渣打银行新加坡账户可通过内地见证渠道申请，适合有新加坡及跨境资金管理需求的用户。具体账户功能与费用以渣打银行新加坡官方最新说明为准。',
+    pros: [
+      '内地见证办理，无需亲赴新加坡',
+      '新加坡本地银行账户，便于跨境资金管理',
+      '纯外资银行，可与渣打其他地区的账户配合使用',
+      '新加坡卡可稳定接收Coinbase等交易所出金',
+      '美元/港币/新币等多币种账户，支持港美股出入金',
+    ],
+    conditions: '港澳通行证或护照 · 500 元律师见证费 + 开户费用',
+    location: '全国大部分城市均可见证',
     time: '约 2-3 周',
   },
 ];
@@ -1968,6 +2041,8 @@ const cryptos = [
 
 document.getElementById('grid-mainland').innerHTML =
   brokers.filter(b => b.group === 'mainland').map(b => renderCard(b)).join('');
+document.getElementById('grid-us-broker').innerHTML =
+  brokers.filter(b => b.group === 'us-broker').map(b => renderCard(b)).join('');
 document.getElementById('grid-hk-broker').innerHTML =
   brokers.filter(b => b.group === 'hk-broker').map(b => renderCard(b)).join('');
 document.getElementById('grid-overseas').innerHTML =
@@ -2152,6 +2227,8 @@ function showDetail(id, isBank) {
   const bankInfoEl = document.getElementById('d-bank-info');
   if (isBank && (item.category === 'witness' || item.category === 'usbank') && item.pros) {
     bankInfoEl.style.display = 'block';
+    const bankConsSection = document.getElementById('d-bank-cons-section');
+    bankConsSection.style.display = item.id === 'scb-sg' ? 'none' : 'block';
     document.getElementById('d-pros').innerHTML =
       item.pros.map(p => `<div class="flex gap-2"><span class="text-green-500 flex-shrink-0">•</span><span>${p}</span></div>`).join('');
     // 华美银行显示资金转移路径和团办渠道
@@ -2184,9 +2261,9 @@ function showDetail(id, isBank) {
   // 判断是否有文章链接
   const hasArticle = item.articleLinks || item.articleLink;
 
-  // 线上银行：独立的产品介绍（无教程时显示）
+  // 线上银行：独立的产品介绍（无教程时显示，但StarryBlu始终显示）
   const descSection = document.getElementById('d-desc-section');
-  if (isBank && item.category === 'online' && item.desc && !hasArticle) {
+  if (isBank && item.category === 'online' && item.desc && (!hasArticle || item.id === 'starryblu')) {
     descSection.style.display = 'block';
     document.getElementById('d-desc-content').innerHTML = item.desc.replace(/\n/g, '<br>');
   } else {
@@ -2218,9 +2295,10 @@ function showDetail(id, isBank) {
     whySection.style.display = 'none';
     stepsSection.style.display = 'none';
   }
-  // 重点提醒（StarryBlu和Wise）
-  if (['starryblu', 'wise'].includes(item.id) && item.tips) {
+  // 重点提醒（StarryBlu和Wise）/ 注意事项（老虎证券香港）
+  if (['starryblu', 'wise', 'tiger-hk'].includes(item.id) && item.tips) {
     tipsSection.style.display = 'block';
+    tipsSection.querySelector('h3').textContent = item.id === 'tiger-hk' ? '⚠️ 注意事项' : '⚠️ 重点提醒';
     document.getElementById('d-tips-content').innerHTML = item.tips.replace(/\n/g, '<br>');
   } else {
     tipsSection.style.display = 'none';
@@ -2236,10 +2314,11 @@ function showDetail(id, isBank) {
     pubaccountSection.style.display = 'block';
     const descEl = document.getElementById('d-bank-desc');
     descEl.innerHTML = (item.desc || '').replace(/\n/g, '<br>');
-    descEl.style.display = item.desc ? 'block' : 'none';
-    // Wise和iFAST删除公众号区块，只显示教程按钮
-    // StarryBlu删除公众号区块，将教程按钮移到图片下方
-    const isSimpleMode = ['wise', 'ifast', 'starryblu'].includes(item.id);
+    // StarryBlu在d-desc-section显示desc，这里隐藏d-bank-desc避免重复
+    descEl.style.display = (item.desc && item.id !== 'starryblu') ? 'block' : 'none';
+    // Wise、iFAST、StarryBlu和BBAE删除公众号区块，只显示教程按钮
+    // StarryBlu将教程按钮移到图片下方
+    const isSimpleMode = ['wise', 'ifast', 'starryblu', 'bbae'].includes(item.id);
     const isStarryBluMove = item.id === 'starryblu';
     if (qrSection) qrSection.style.display = isSimpleMode ? 'none' : 'block';
     // StarryBlu将链接移到d-starryblu-links-section，隐藏原linksSection
@@ -2265,6 +2344,8 @@ function showDetail(id, isBank) {
     articleLinksEl.innerHTML = '';
     if (links.length > 0) {
       links.forEach((url, i) => {
+        // Wise和iFAST的查看开户教程按钮移到立即申请下方
+        if (['wise', 'ifast'].includes(item.id)) return;
         const label = links.length === 1 ? '查看开户教程 →' : `开户教程（${['一','二','三','四','五'][i] || i+1}）→`;
         const a = document.createElement('a');
         a.href = url;
@@ -2314,6 +2395,13 @@ function showDetail(id, isBank) {
       }).join('');
   }
 
+  // 老虎证券香港的注意事项放在开户流程下方，其他产品保持原位置
+  if (item.id === 'tiger-hk') {
+    tutorialSection.after(tipsSection);
+  } else {
+    tutorialSection.before(tipsSection);
+  }
+
   // 下载链接
   const downloadSection = document.getElementById('d-download-section');
   if (item.downloadLinks) {
@@ -2358,11 +2446,20 @@ function showDetail(id, isBank) {
     telegramSection.style.display = 'none';
   }
 
+  // iFAST专属：重点提醒放在立即申请上方
+  const ifastTipsBeforeLink = document.getElementById('d-ifast-tips-before-link');
+  if (item.id === 'ifast' && item.tips) {
+    ifastTipsBeforeLink.style.display = 'block';
+    document.getElementById('d-ifast-tips-content').innerHTML = item.tips.replace(/\n/g, '<br>');
+  } else {
+    ifastTipsBeforeLink.style.display = 'none';
+  }
+
   // 按钮：券商 + 线上银行显示，赴港/见证银行（无 link）隐藏
-  // 华美银行和盈透证券内地版不显示立即开户按钮
+  // 华美银行和华泰漲樂全球通不显示立即开户按钮
   const linkEl = document.getElementById('d-link');
   const linkTopEl = document.getElementById('d-link-top');
-  if (item.link && !['huamei', 'ibkr-mainland'].includes(item.id)) {
+  if (item.link && !['huamei', 'huatai-global'].includes(item.id)) {
     const btnText = (isBank && item.category === 'online') ? '立即申请 →' : '立即开户 →';
     const btnClass = `block text-center text-white font-bold py-4 rounded-2xl text-base transition-colors ${item.btnColor}`;
     linkEl.href = item.link;
@@ -2381,6 +2478,21 @@ function showDetail(id, isBank) {
   } else {
     linkEl.style.display = 'none';
     linkTopEl.style.display = 'none';
+  }
+
+  // StarryBlu专属：开户教程放在立即申请下方
+  if (item.id === 'starryblu') {
+    linkEl.after(starrybluLinksSection);
+  }
+
+  // Wise/iFAST专属：查看开户教程放在立即申请下方
+  const onlineTutorialAfterLink = document.getElementById('d-online-tutorial-after-link');
+  if (['wise', 'ifast'].includes(item.id) && item.articleLink) {
+    onlineTutorialAfterLink.style.display = 'block';
+    onlineTutorialAfterLink.innerHTML = `<a href="${item.articleLink}" target="_blank" rel="noopener noreferrer" class="block text-center text-white font-bold py-4 rounded-2xl text-base transition-colors ${item.btnColor}">查看开户教程 →</a>`;
+  } else {
+    onlineTutorialAfterLink.style.display = 'none';
+    onlineTutorialAfterLink.innerHTML = '';
   }
 
   // 切换视图
