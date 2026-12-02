@@ -429,7 +429,7 @@
       <div class="flex flex-wrap justify-center gap-3 text-sm mb-6">
         <a href="#mainland" class="hero-pill-mainland bg-red-500/15 border border-red-500/35 text-red-300 hover:bg-red-500/25 hover:border-red-400/60 px-5 py-2 rounded-full transition-all font-medium">🪪 内地身份开户</a>
         <a href="#bank" class="hero-pill-bank bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400/60 px-5 py-2 rounded-full transition-all font-medium">🏦 香港银行卡</a>
-        <a href="#usbank" class="hero-pill-usbank bg-blue-500/15 border border-blue-500/35 text-blue-300 hover:bg-blue-500/25 hover:border-blue-400/60 px-5 py-2 rounded-full transition-all font-medium">🌏 境外银行卡</a>
+        <a href="#usbank" class="hero-pill-usbank bg-blue-500/15 border border-blue-500/35 text-blue-300 hover:bg-blue-500/25 hover:border-blue-400/60 px-5 py-2 rounded-full transition-all font-medium">🌏 美国/新加坡银行卡</a>
         <a href="#vpn" class="hero-pill-vpn bg-purple-500/15 border border-purple-500/35 text-purple-300 hover:bg-purple-500/25 hover:border-purple-400/60 px-5 py-2 rounded-full transition-all font-medium">🚀 VPN 推荐</a>
         <a href="#sim" class="hero-pill-sim bg-pink-500/15 border border-pink-500/35 text-pink-300 hover:bg-pink-500/25 hover:border-pink-400/60 px-5 py-2 rounded-full transition-all font-medium">📱 境外SIM卡</a>
         <a href="#overseas" class="hero-pill-overseas bg-blue-500/15 border border-blue-500/35 text-blue-300 hover:bg-blue-500/25 hover:border-blue-400/60 px-5 py-2 rounded-full transition-all font-medium" style="display:none">🌏 境外身份开户</a>
@@ -453,7 +453,7 @@
               </div>
               <div class="notify-item flex items-start gap-2 flex-shrink-0">
                 <span class="text-emerald-400 flex-shrink-0 text-xs leading-5">🎉</span>
-                <span class="text-gray-300 text-xs leading-5">腾达证券 9 月融资打新，只需要 9 HKD</span>
+                <span class="text-gray-300 text-xs leading-5">腾达证券 12 月开户入金，赠送ANT股票</span>
               </div>
               <div class="notify-item flex items-start gap-2 flex-shrink-0">
                 <span class="text-amber-400 flex-shrink-0 text-xs leading-5">🎁</span>
@@ -557,8 +557,8 @@
         <div class="mb-4">
           <h3 class="text-base font-bold text-emerald-300 tracking-tight mb-1">💻 线上办理</h3>
           <p class="text-sm text-gray-400 mb-0.5">全程线上完成，无需出境，适合大陆用户跨境入金</p>
-          <p class="text-xs text-gray-500 mb-1.5">流程：大陆银行汇款 → iFAST 银行 → Wise 转账 → 券商入金</p>
-          <a href="https://jm5p1e842p.feishu.cn/docx/LLVldqkqRoRfG5x49Euc8XkXnzh?from=from_copylink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs text-blue-400 hover:text-blue-300 transition-colors font-medium">📖 查看完整入金指导教程 →</a>
+          <p class="text-xs text-gray-500 mb-1.5">入金：大陆银行 → IFAST银行 → Wise → 券商</p>
+          <p class="text-xs text-gray-500 mb-1.5">出金： 券商 → Wise → 熊猫速汇 → 大陆银行</p>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5" id="grid-bank-online"></div>
       </div>
@@ -580,7 +580,7 @@
     <!-- 境外银行卡 -->
     <section id="usbank" class="section-card">
       <div class="mb-4">
-        <h2 class="text-xl md:text-2xl font-extrabold tracking-tight section-title-blue mb-1">🌏 境外银行卡</h2>
+        <h2 class="text-xl md:text-2xl font-extrabold tracking-tight section-title-blue mb-1">🌏 美国/新加坡银行卡</h2>
       </div>
       <div class="flex flex-wrap gap-2 mb-5">
         <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-300">💡 不需要海外身份和海外地址</span>
@@ -1006,7 +1006,7 @@ const brokers = [
     id: 'fuxing',
     group: 'mainland',
     name: '复星证券',
-    tag: '香港持牌 · 终身免佣 · 需VPN · 推荐',
+    tag: '香港持牌 · 终身免佣 · 推荐',
     icon: 'images/icon-fuxing.webp',
     iconBg: 'bg-orange-50',
     iconColor: 'text-orange-600',
@@ -1099,7 +1099,7 @@ const brokers = [
     id: 'bit',
     group: 'mainland',
     name: 'BIT',
-    tag: '无CRS · 0佣金 · 稳定币入金 · 无需港卡',
+    tag: '无CRS · 稳定币入金 · 无需港卡',
     icon: 'images/icon-bit.webp',
     iconBg: 'bg-blue-50',
     iconColor: 'text-blue-600',
@@ -1108,8 +1108,8 @@ const brokers = [
     code: '3EJXZE',
     poster: 'images/bit12.webp',
     perks: [
-      '终身0佣金，平台费仅 $0.005/股',
-      '无CRS信息交换',
+      '终身0佣金，平台费$0.005/股，美股最低$1每笔',
+      '不丹拍照，无CRS信息交换',
       '真实美股交易（非Tokenized Stock/非CFD），有股息、分红、投票权，区别于代币合约',
       '多种入金方式：USDT/USDC、银行电汇、股票转仓',
     ],
@@ -1703,7 +1703,7 @@ const banks = [
     id: 'wise',
     category: 'online',
     name: 'Wise',
-    tag: '全球多币种账户 · 手续费低 · 跨境人士必开',
+    tag: '全球多币种账户 · 手续费低 · 跨境人士必开 · 入金券商',
     icon: 'images/icon-wise.webp',
     iconBg: 'bg-green-50',
     iconColor: 'text-green-600',
@@ -1732,7 +1732,7 @@ const banks = [
     id: 'pandaremit',
     category: 'online',
     name: '熊猫速汇',
-    tag: '跨境汇款 · 汇率优 · 到账快',
+    tag: '跨境汇款 · 汇率优 · 到账快 · 境外资金回国',
     icon: 'images/icon-xiongmaosuhui.webp',
     iconBg: 'bg-yellow-50',
     iconColor: 'text-yellow-600',
