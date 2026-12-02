@@ -388,9 +388,9 @@
   <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
     <div class="flex items-center gap-2.5">
       <button onclick="showList()" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
-        <img src="images/icon-guide.webp" class="w-8 h-8 rounded-full object-cover" alt="海布里之王">
+        <img src="images/icon-guide.webp" class="w-10 h-10 rounded-lg object-cover" alt="海布里之王">
       </button>
-      <span class="font-bold text-white text-lg tracking-tight">海布里之王</span>
+      <span class="font-bold text-white text-xl tracking-tight">海布里之王</span>
     </div>
     <div class="flex items-center gap-3">
       <div style="position:relative;">
@@ -568,7 +568,6 @@
         <div class="mb-4">
           <h3 class="text-base font-bold text-emerald-300 tracking-tight mb-1">🇭🇰 赴港办卡</h3>
           <p class="text-sm text-gray-400 mb-0.5">连接香港 WiFi，全程线上开户，无需线下</p>
-          <p class="text-xs text-gray-500">前往香港后下载对应 App 即可完成 · 攻略关注「华尔街财富通」公众号</p>
         </div>
         <div class="flex flex-wrap gap-2 mb-5">
           <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">★ 众安银行、汇丰银行、中银香港 · 赴港首开这三家</span>
@@ -606,12 +605,12 @@
     <section id="sim" class="section-card">
       <div class="mb-4">
         <h2 class="text-xl md:text-2xl font-extrabold tracking-tight section-title-pink mb-1">📱 境外SIM卡</h2>
-        <p class="text-sm text-gray-500">银行或境外APP注册使用需要接收短信验证码，选一个稳定SIM卡</p>
       </div>
 
       <!-- 接码卡 -->
       <div class="mb-6">
-        <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-3">🔑 接码卡</h3>
+        <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-1">🔑 接码卡</h3>
+        <p class="text-sm text-gray-500 mb-3 font-bold">银行或境外APP注册时+86收不到验证码，选一个国外SIM卡</p>
         <div class="flex flex-wrap gap-2 mb-4">
           <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-pink-500/15 border border-pink-400/30 text-pink-300">★ OneNz · 稳定接收验证码</span>
           <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300">★ hahasim · 香港本地号码</span>
@@ -622,7 +621,8 @@
 
       <!-- 境外流量卡 -->
       <div>
-        <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-3">📶 境外流量卡</h3>
+        <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-1">📶 境外流量卡</h3>
+        <p class="text-sm text-gray-500 mb-3 font-bold">如果觉得VPN不好用也不合规，可以用境外流量卡看世界</p>
         <div class="flex flex-wrap gap-2 mb-4">
           <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-lime-500/15 border border-lime-400/30 text-lime-600">★ Lucky2 40G · 用完不限量</span>
           <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-yellow-500/15 border border-yellow-400/30 text-yellow-600">★ Lucky2 80G · 超大流量</span>
@@ -749,6 +749,11 @@
     <p id="d-desc-content" class="text-sm text-gray-300 leading-relaxed bg-gray-900 border border-gray-700 rounded-2xl p-5"></p>
   </div>
 
+  <!-- 银行分章介绍（星展等） -->
+  <div id="d-bank-intro-section" style="display:none;" class="mb-6">
+    <div id="d-bank-intro-content" class="space-y-4"></div>
+  </div>
+
   <!-- ★ 开户按钮（顶部，券商专属）— 看完优点/海报立即行动 -->
   <a id="d-link-top" href="#" target="_blank" rel="noopener noreferrer" style="display:none;"
      class="block text-center text-white font-bold py-4 rounded-2xl text-base transition-colors mb-6">
@@ -769,7 +774,7 @@
 
   <!-- 优缺点 + 条件（内地见证银行专属） -->
   <div id="d-bank-info" style="display:none;" class="mb-6 space-y-4">
-    <div>
+    <div id="d-bank-pros-section">
       <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-3">✅ 优点</h3>
       <div id="d-pros" class="bg-green-900/20 border border-green-800/50 rounded-2xl p-5 space-y-2 text-sm text-gray-300 leading-relaxed"></div>
     </div>
@@ -840,7 +845,6 @@
         <img src="images/qr-official.webp" class="w-28 h-28 rounded-xl object-cover flex-shrink-0" alt="公众号二维码">
         <div class="flex flex-col gap-3">
           <div>
-            <div class="font-semibold text-white mb-1">「华尔街财富通」公众号图文教程</div>
             <div class="text-sm text-gray-400">点击下方按钮查看详细开户步骤，或扫描左侧二维码关注公众号</div>
           </div>
         </div>
@@ -1009,7 +1013,7 @@ const brokers = [
     btnColor: 'bg-orange-500 hover:bg-orange-600',
     link: 'https://h5.fotechwealth.com/pages/startAccount.html?channel=030003&aeCode=B2&invitationCode=5XGWEC&langType=zhCn',
     code: '5XGWEC',
-    poster: 'images/fuxing-poster.webp',
+    poster: 'images/fuxing.webp',
     perks: ['入金一万，终生免佣'],
     tutorial: [
       '⚠️ 开户需要 VPN 翻墙，节点选香港，全局模式',
@@ -1079,7 +1083,7 @@ const brokers = [
     btnColor: 'bg-indigo-700 hover:bg-indigo-800',
     link: 'https://www.chiefgroup.com.hk/hk/open?rl=ECR&PromoCode=QJ7665',
     code: 'QJ7665',
-    poster: 'images/zhifu-poster.webp',
+    poster: ['images/zhifu1.webp', 'images/zhifu2.webp'],
     tutorial: [
       '⚠️ 开户需要 VPN 翻墙，节点选香港，全局模式',
       '⚠️ 推荐有港卡的开户，开户第一个月内入金才有奖励',
@@ -1129,7 +1133,7 @@ const brokers = [
   },
   {
     id: 'huatai-global',
-    group: 'mainland',
+    group: 'mainland-hidden',
     name: '华泰漲樂全球通',
     tag: '华泰国际 · 港美股交易 · 0佣金0平台费',
     icon: 'images/icon-huatai.webp',
@@ -1155,28 +1159,29 @@ const brokers = [
     btnColor: 'bg-blue-500 hover:bg-blue-600',
     link: 'https://landing.bbae.com/m/h5/new-user-reward-v4?lang=zh-CN&f=invite&referral=ste2ui72x',
     code: 'ste2ui72x',
-    poster: '',
+    poster: 'images/bbae.webp',
+    tips: '通过我的链接注册的用户达标后额外返现50美元，开户时找我确认',
     tutorial: [
       '① 点击下方「立即开户」按钮，跳转官方开户界面',
       '② 完成手机号注册',
       '③ 添加微信获取"开户证明"',
       '④ 按照开户指引完成开户申请',
       '⑤ 提交开户申请，等待审核（1-3 个工作日）',
-      '⑥ 审核通过后入金，即可享受本月开户奖励（入金 1 万 HKD 起）',
+      '⑥ 审核通过后入金，即可享受本月开户奖励',
     ],
   },
   {
     id: 'tiger-us',
     group: 'us-broker',
     name: '老虎证券 美国',
-    tag: 'Tiger Brokers · 美国券商 · 美股交易',
+    tag: 'Tiger Brokers · 美国券商 · 免CRS',
     icon: 'images/icon-tiger.webp',
     iconBg: 'bg-amber-50',
     iconColor: '',
     btnColor: 'bg-amber-500 hover:bg-amber-600',
-    link: 'https://www.tigersecurities.com/signup?source=inner&invite=yury3288',
+    link: 'https://www.tradeup.com/activity/market/welcome',
     code: 'yury3288',
-    poster: '',
+    poster: 'images/laohuus1.webp',
     tutorial: [
       '① 添加微信获取"开户证明"（需付费，不成功退款）',
       '② 按照开户指引完成开户申请',
@@ -1186,7 +1191,7 @@ const brokers = [
   },
   {
     id: 'firstrade',
-    group: 'us-broker',
+    group: 'us-broker-hidden',
     name: 'Firstrade（第一证券）',
     tag: '美国持牌 · 中文服务 · 0佣金0平台费0期权费',
     icon: 'images/icon-firstrade.webp',
@@ -1194,7 +1199,19 @@ const brokers = [
     iconColor: 'text-blue-800',
     btnColor: 'bg-blue-800 hover:bg-blue-900',
     link: 'https://www.firstrade.com/',
-    poster: '',
+    poster: 'images/firstradefree.webp',
+    perks: [
+      '免佣金交易：Firstrade为投资者提供免佣金的美股、ETF和期权交易，有利于降低投资成本。',
+      '开户简单：开户只需要护照即可，不需要境外生活/学习证明。',
+      '用户体验良好：Firstrade 同时支持网页和移动端应用，使得投资者可以轻松地在任何地点进行交易。',
+      '安全可靠：作为一家拥有几十年历史的券商，Firstrade在业界具有较高的信誉。此外，Firstrade是美国金融业监管机构（FINRA）和证券投资者保护公司（SIPC）的成员，投资者的资金享有一定程度的保障。',
+      '专业的客户服务：Firstrade提供在线客服、电话支持以及电子邮件回复等多种方式，以解决投资者在交易过程中遇到的问题。',
+      '慷慨的补贴机制：1）转户到Firstrade，客户可以获得转户费用补贴，实报实销，最高250美元；2）电汇入金的客户，产生的电汇费用可获得补偿，一般为每入金$2500可获得$25补贴。具体以官网实时信息为准。',
+    ],
+    cons: [
+      '客户端及交易网站未针对华人客户习惯优化，使用起来可能不太习惯。',
+      '网址在部分地区无法直接访问。',
+    ],
     tutorial: [
       '① 点击下方「立即开户」按钮，跳转 Firstrade 官方开户界面',
       '② 按页面提示填写个人资料并上传所需身份证明文件',
@@ -1366,13 +1383,15 @@ const brokers = [
     btnColor: 'bg-blue-600 hover:bg-blue-700',
     link: 'https://render.alipay.com/p/c/180020570000149153/index.html?invite-code=LPWHFSK6',
     code: 'LPWHFSK6',
-    poster: 'images/mayi-poster.webp',
+    poster: 'images/mayi1.webp',
     guideImage: 'images/mayi-guide.webp',
     perks: [
-      '资金回国通道，支持跨境转账',
-      '开户奖励丰厚，详见海报',
-      '0门槛、0年费、0管理费、0跨境转账费',
-      '开户便捷，仅需身份证+通行证',
+      '🟢在线5分钟完成开户，只要人在澳门，连接本地免费wifi开户即可，全程无需去柜台。使用身份证+港澳通行证+出入境小票即可完成开户，无需其他任何证明；',
+      '💰免账户管理费、免年费、无入金门槛；',
+      '🆓澳门蚂蚁银行转出转入（澳门币、美刀、港纸）都不收取任何的手续费；',
+      '💸账户里的澳门币可以转入内地支付宝，且免手续费，实时到账，内地支付宝秒收人民币，轻松实现境外资金境内使用；',
+      '🏦境外投资一站式服务：蚂蚁银行App内可快捷开通投资账户，用于港股、美股投资，费用低于其他银行；',
+      '🏆阿里巴巴+蚂蚁集团双重品牌加持！',
     ],
     tutorial: [
       '⚠️ 重要：需前往澳门才能完成开户，但第一步可在内地操作',
@@ -1396,7 +1415,7 @@ const brokers = [
     code: 'yury3288',
     statusNote: '老虎证券仅限海外身份（香港/新加坡等境外证件）开户，大陆身份不可开。当前暂停入金，恢复后入金留存 60 天可领奖励。',
     tips: '添加微信，获取香港面签攻略',
-    poster: '',
+    poster: ['images/laohu1.webp', 'images/laohu2.webp'],
     tutorial: [
       '① 点击下方「立即开户」按钮，跳转官方开户界面',
       '② 完成手机号注册',
@@ -1482,7 +1501,7 @@ const banks = [
   {
     id: 'scb',
     category: 'witness',
-    name: '渣打银行',
+    name: '渣打银行 香港',
     tag: 'Standard Chartered · 纯外资 · 最推荐',
     icon: 'images/icon-scb.webp',
     iconBg: 'bg-blue-50',
@@ -1497,7 +1516,7 @@ const banks = [
     cons: [
       '需存入 50 万元并锁定三个月（可选定存或理财，自行选择）',
     ],
-    conditions: '港澳通行证或护照 · 约 500 元律师见证费 · 存 50 万',
+    conditions: '港澳通行证或护照 + 约 400 元律师见证费 + 存50万锁定三个月（可选定存或理财）',
     location: '全国大部分城市均有见证网点',
     time: '约 2-3 周',
   },
@@ -1517,7 +1536,7 @@ const banks = [
       '📈 恒生中国内地账户，可以通过境外代客理财投资标普500等场外QDII产品。\n额度高，合规性好，无境外投资20%税。',
       '🏆 高级账户全球汇款免费，6个月后可申请降级，优越理财降级为优进理财账户。\n降级后不收管理费，且港卡的Global Money、万事达多币种扣账卡不受影响。',
     ],
-    conditions: '港澳通行证或护照 · 约500元见证费 · 50万存3个月',
+    conditions: '港澳通行证或护照 + 约 400 元律师见证费 + 存50万锁定三个月（可选定存或理财）',
     location: '上海、北京、天津、杭州、福州、广州、深圳、佛山、东莞',
     time: '约 2-3 周',
   },
@@ -1553,18 +1572,82 @@ const banks = [
     iconBg: 'bg-gray-800',
     iconColor: 'text-white',
     btnColor: 'bg-gray-900 hover:bg-black',
-    pros: [
-      '新加坡最大银行，亚洲领先的金融集团',
-      '可同时开通香港和新加坡账户，资金调拨灵活',
-      '全球汇款网络覆盖广，转账便捷',
-      '可在国内购买FCN/ELI等产品，进行美股投资',
+    introSections: [
+      {
+        title: '国内见证开港卡/新卡',
+        paragraphs: [
+          '除了大家熟知的汇丰、渣打、恒生、东亚，其实还有一位亚洲隐藏王者——新加坡星展银行（DBS）。',
+          '它不仅能全程国内见证下香港/新加坡 VIP 账户，更稀缺的是：不用出境，直接用国内星展账户的 QDII 额度，就能配置挂钩美股 QQQ、半导体（SOXX）及贝莱德等全球头部资管产品。',
+        ],
+      },
+      {
+        title: '为什么选星展？',
+        paragraphs: [
+          '在海外资产配置里，资金安全永远排第一。星展（DBS）由新加坡淡马锡控股，是新加坡最大的商业银行，资信评级在亚洲商业银行中处于顶尖梯队：',
+        ],
+        list: [
+          '🔹 连续 18 年获《环球金融》评为“亚洲最安全银行”',
+          '🔹 全球极少数同时包揽《欧洲货币》《环球金融》《银行家》三大权威刊物“全球最佳银行”的机构',
+          '🔹 数字化体验极强，App 流畅度远超传统老牌英资行',
+        ],
+      },
+      {
+        title: '境内核心亮点：额度充裕的 QDII 与高息配置',
+        paragraphs: [
+          '很多人只盯着境外卡，却忽略了星展中国（境内支行）本身的跨境投资能力：',
+        ],
+        list: [
+          '1️⃣ QDII 代客境外投资：合规通道，无需换汇出境，可借道全球顶级资管（如贝莱德等）布局美股大盘、科技/半导体（如 QQQ、SOXX 映射标的）及海外债，额度相对充裕。',
+          '2️⃣ 高派息策略基金：甄选全球高息股债基金，月度/季度派息，适合做现金流打底。',
+          '3️⃣ FCI 结构性产品：星展自研强势品类，挂钩海内外多元资产，在震荡市里对冲单边下跌风险。',
+        ],
+      },
+      {
+        title: '境外账户优势：一站式全球多币种',
+        paragraphs: [
+          '通过国内见证下户的星展香港 / 新加坡账户，能解决绝大多数跨境资金需求：',
+        ],
+        list: [
+          '🌍 多币种合一：默认支持新元、美元、港币、欧元、英镑、日元、澳元等主流币种，汇率透明，适配留学、贸易及港美股券商出入金。',
+          '📈 投融资品类全：境外端直接打通全球股票、公募/私募基金、固收债券及另类投资。',
+        ],
+      },
+      {
+        title: '开户门槛：两档核心层级',
+        paragraphs: [
+          '星展不走“低门槛普惠”路线，主要面向中高净值客群：',
+        ],
+        list: [
+          '💎 丰盛理财 VIP（主流之选）：星展中国月日均资产达标 100 万人民币（存款/理财均可计入），即可申请跨境见证开立【星展香港 / 新加坡 VIP 账户】。达标期间可豁免账户管理费（注：若后续资金转出导致两地均不达标，境外账户会产生月费，开户前需向 RM 确认最新豁免规则）。',
+          '👑 丰盛私人客户（TPC）：达标 700 万人民币级别（新加坡/香港对应 150 万新币 / 800 万港币层级），解锁私行级定制方案与更广阔的另类/合规数字资产配置通道。',
+        ],
+      },
+      {
+        title: '⏱️ 全流程时间线',
+        paragraphs: [
+          '线下网点开立国内星展户（约 1 小时） → 资产达标后预约律所/银行见证签字（见证工本费约 550 元） → 资料寄往境外审核，通常 3–4 周获批下户。（注：内地见证为核验递交，最终审批结果以香港/新加坡端为准）',
+        ],
+      },
+      {
+        title: '总结一下',
+        paragraphs: [
+          '星展适合手头有 100 万以上闲置资金、既想在国内安稳吃息/借道 QDII 买美股核心资产，又想无痛拿下一张顶级新加坡/香港卡的朋友。',
+        ],
+      },
+      {
+        title: '⚠️ 提醒',
+        paragraphs: [
+          '不同城市支行的资金留存周期要求、新加坡签证预审口径略有差异，去网点前一定要先对接客户经理预审，避免白跑一趟。',
+          '对星展境内外开户细则、QDII 产品清单或各行横向对比感兴趣的朋友，欢迎进交流群一起探讨。',
+        ],
+      },
     ],
     cons: [
       '资金门槛高，需存入100万并锁定6个月，无法通过降级免管理费',
       '见证网点相对较少',
     ],
-    conditions: '身份证 + 港澳通行证或护照 · 约 500 元见证费 · 存 30 万 6 个月',
-    location: '北京、上海、广州、深圳等主要城市',
+    conditions: '身份证 + 港澳通行证或护照 · 约 500 元见证费 · 存 100 万 6 个月',
+    location: '北京、上海、广州、深圳、杭州',
     time: '约 2-4 周',
   },
   {
@@ -1586,7 +1669,7 @@ const banks = [
       '跨境汇款费用较高（建议用兴业寰宇人生等渠道汇款）',
       '降级只能到香港分行',
     ],
-    conditions: '护照 + 50万存3个月',
+    conditions: '港澳通行证或护照 + 约 400 元律师见证费 + 存50万锁定三个月（可选定存或理财）',
     location: '北京，上海一线城市',
     time: '约 1-2 个月',
   },
@@ -1610,9 +1693,9 @@ const banks = [
     cons: [
       '降级汇丰One，需保持港卡账户内月日均1万港币，才可以免管理费',
     ],
-    conditions: '身份证 + 港澳通行证 · 需存 50 万3个月',
-    location: '北京、上海、广州等一线城市（武汉地区仅能办汇丰）',
-    time: '约 5 个工作日',
+    conditions: '港澳通行证或护照 + 约 400 元律师见证费 + 存50万锁定三个月（可选定存或理财）',
+    location: '北京、上海、广州等一线城市',
+    time: '约1-2周',
   },
 
   // ---------- 线上办理 ----------
@@ -1662,7 +1745,7 @@ const banks = [
   },
   {
     id: 'starryblu',
-    category: 'online',
+    category: 'online-hidden',
     name: 'StarryBlu',
     tag: '跨境汇款 · 线上开户 · 多币种账户 · 万事达卡',
     articleLink: 'https://dabaiketang.com/starryblu-registration-guide/',
@@ -1809,7 +1892,7 @@ const banks = [
       '新加坡卡可稳定接收Coinbase等交易所出金',
       '美元/港币/新币等多币种账户，支持港美股出入金',
     ],
-    conditions: '港澳通行证或护照 · 500 元律师见证费 + 开户费用',
+    conditions: '港澳通行证或护照 + 500 元律师见证费 + 开户费用',
     location: '全国大部分城市均可见证',
     time: '约 2-3 周',
   },
@@ -2117,10 +2200,26 @@ function showDetail(id, isBank) {
   if (!isBank && item.perks && item.perks.length > 0) {
     perksSection.style.display = 'block';
     perksEl.innerHTML = item.perks.map(p =>
-      `<div class="flex items-start gap-2 bg-green-100 text-green-800 text-sm font-semibold px-4 py-2.5 rounded-xl"><span class="flex-shrink-0">✅</span><span>${p}</span></div>`
+      item.id === 'mayi'
+        ? `<div class="flex items-start gap-2 bg-green-100 text-green-800 text-sm font-semibold px-4 py-2.5 rounded-xl"><span>${p}</span></div>`
+        : `<div class="flex items-start gap-2 bg-green-100 text-green-800 text-sm font-semibold px-4 py-2.5 rounded-xl"><span class="flex-shrink-0">✅</span><span>${p}</span></div>`
     ).join('');
   } else {
     perksSection.style.display = 'none';
+  }
+
+  // Firstrade劣势（复用注意事项区域）
+  const firstradeConsSection = document.getElementById('d-sim-cons');
+  if (item.id === 'firstrade' && item.cons && item.cons.length > 0) {
+    firstradeConsSection.style.display = 'block';
+    firstradeConsSection.querySelector('h3').textContent = '⚠️ Firstrade 劣势';
+    const consContent = document.getElementById('d-sim-cons-content');
+    consContent.className = 'bg-red-50 border border-red-200 rounded-2xl p-5 text-sm text-red-800 leading-relaxed';
+    consContent.innerHTML = item.cons.map(c =>
+      `<div class="flex gap-2 mb-2"><span class="text-red-500 flex-shrink-0">•</span><span>${c}</span></div>`
+    ).join('');
+  } else {
+    firstradeConsSection.style.display = 'none';
   }
 
   // 获取开户证明（所有券商）
@@ -2134,7 +2233,9 @@ function showDetail(id, isBank) {
     posterSection.style.display = 'block';
     // 盈透证券改为"资金通道"
     if (posterTitle) {
-      posterTitle.textContent = ['ibkr', 'ibkr-mainland'].includes(item.id) ? '💰 资金通道' : '🎁 本月奖励海报';
+      posterTitle.textContent = item.id === 'firstrade'
+        ? '交易佣金一览'
+        : (['ibkr', 'ibkr-mainland'].includes(item.id) ? '💰 资金通道' : '🎁 本月奖励海报');
     }
     if (item.poster) {
       const posters = Array.isArray(item.poster) ? item.poster : [item.poster];
@@ -2225,12 +2326,15 @@ function showDetail(id, isBank) {
 
   // 内地见证银行：优缺点 / 条件 / 位置 / 时间
   const bankInfoEl = document.getElementById('d-bank-info');
-  if (isBank && (item.category === 'witness' || item.category === 'usbank') && item.pros) {
+  if (isBank && (item.category === 'witness' || item.category === 'usbank') && (item.pros || item.introSections)) {
     bankInfoEl.style.display = 'block';
+    const hasPros = item.pros && item.pros.length > 0;
+    document.getElementById('d-bank-pros-section').style.display = hasPros ? 'block' : 'none';
     const bankConsSection = document.getElementById('d-bank-cons-section');
-    bankConsSection.style.display = item.id === 'scb-sg' ? 'none' : 'block';
-    document.getElementById('d-pros').innerHTML =
-      item.pros.map(p => `<div class="flex gap-2"><span class="text-green-500 flex-shrink-0">•</span><span>${p}</span></div>`).join('');
+    bankConsSection.style.display = ['scb', 'scb-sg', 'hangseng'].includes(item.id) ? 'none' : 'block';
+    document.getElementById('d-pros').innerHTML = hasPros
+      ? item.pros.map(p => `<div class="flex gap-2"><span class="text-green-500 flex-shrink-0">•</span><span>${p}</span></div>`).join('')
+      : '';
     // 华美银行显示资金转移路径和团办渠道
     const huameiTransferSection = document.getElementById('d-huamei-transfer');
     if (huameiTransferSection) huameiTransferSection.style.display = item.id === 'huamei' ? 'block' : 'none';
@@ -2270,6 +2374,22 @@ function showDetail(id, isBank) {
     descSection.style.display = 'none';
   }
 
+  // 银行分章介绍（有introSections时显示）
+  const bankIntroSection = document.getElementById('d-bank-intro-section');
+  if (item.introSections && item.introSections.length > 0) {
+    bankIntroSection.style.display = 'block';
+    document.getElementById('d-bank-intro-content').innerHTML = item.introSections.map(section => `
+      <section class="bg-gray-900 border border-gray-700 rounded-2xl p-5 space-y-3">
+        <h3 class="text-base font-bold text-white">${section.title}</h3>
+        ${(section.paragraphs || []).map(p => `<p class="text-sm text-gray-300 leading-7">${p}</p>`).join('')}
+        ${(section.list || []).length > 0 ? `<div class="space-y-2">${section.list.map(line => `<div class="text-sm text-gray-300 leading-7">${line}</div>`).join('')}</div>` : ''}
+      </section>
+    `).join('');
+  } else {
+    bankIntroSection.style.display = 'none';
+    document.getElementById('d-bank-intro-content').innerHTML = '';
+  }
+
   // StarryBlu专属：为什么推这张卡 / 开卡步骤 / 重点提醒
   const whySection = document.getElementById('d-why-section');
   const stepsSection = document.getElementById('d-steps-section');
@@ -2295,10 +2415,10 @@ function showDetail(id, isBank) {
     whySection.style.display = 'none';
     stepsSection.style.display = 'none';
   }
-  // 重点提醒（StarryBlu和Wise）/ 注意事项（老虎证券香港）
-  if (['starryblu', 'wise', 'tiger-hk'].includes(item.id) && item.tips) {
+  // 重点提醒（StarryBlu和Wise）/ 注意事项（老虎证券香港和BBAE）
+  if (['starryblu', 'wise', 'tiger-hk', 'bbae'].includes(item.id) && item.tips) {
     tipsSection.style.display = 'block';
-    tipsSection.querySelector('h3').textContent = item.id === 'tiger-hk' ? '⚠️ 注意事项' : '⚠️ 重点提醒';
+    tipsSection.querySelector('h3').textContent = ['tiger-hk', 'bbae'].includes(item.id) ? '⚠️ 注意事项' : '⚠️ 重点提醒';
     document.getElementById('d-tips-content').innerHTML = item.tips.replace(/\n/g, '<br>');
   } else {
     tipsSection.style.display = 'none';
@@ -2395,8 +2515,8 @@ function showDetail(id, isBank) {
       }).join('');
   }
 
-  // 老虎证券香港的注意事项放在开户流程下方，其他产品保持原位置
-  if (item.id === 'tiger-hk') {
+  // 老虎证券香港和BBAE的注意事项放在开户流程下方，其他产品保持原位置
+  if (['tiger-hk', 'bbae'].includes(item.id)) {
     tutorialSection.after(tipsSection);
   } else {
     tutorialSection.before(tipsSection);
@@ -2496,7 +2616,7 @@ function showDetail(id, isBank) {
   }
 
   // 切换视图
-  window._listScrollY = window.scrollY;
+  saveListScroll();
   document.getElementById('list-view').style.display = 'none';
   const detailEl = document.getElementById('detail-view');
   detailEl.style.display = 'block';
@@ -2523,6 +2643,7 @@ function showVpnDetail(item) {
   document.getElementById('d-contact-section').style.display = 'none';
   document.getElementById('d-pubaccount-section').style.display = 'none';
   document.getElementById('d-desc-section').style.display = 'none';
+  document.getElementById('d-bank-intro-section').style.display = 'none';
   document.getElementById('d-why-section').style.display = 'none';
   document.getElementById('d-steps-section').style.display = 'none';
   document.getElementById('d-tips-section').style.display = 'none';
@@ -2531,6 +2652,7 @@ function showVpnDetail(item) {
   document.getElementById('d-income-section').style.display = 'none';
   document.getElementById('d-telegram-section').style.display = 'none';
   document.getElementById('d-link-top').style.display = 'none';
+  document.getElementById('d-sim-cons').style.display = 'none';
 
   const perksSection = document.getElementById('d-perks-section');
   const perksEl = document.getElementById('d-perks');
@@ -2549,7 +2671,7 @@ function showVpnDetail(item) {
   linkEl.textContent = '立即注册 →';
   linkEl.style.display = 'block';
 
-  window._listScrollY = window.scrollY;
+  saveListScroll();
   document.getElementById('list-view').style.display = 'none';
   const detailEl = document.getElementById('detail-view');
   detailEl.style.display = 'block';
@@ -2576,6 +2698,7 @@ function showSimDetail(item) {
   document.getElementById('d-contact-section').style.display = 'none';
   document.getElementById('d-pubaccount-section').style.display = 'none';
   document.getElementById('d-desc-section').style.display = 'none';
+  document.getElementById('d-bank-intro-section').style.display = 'none';
   document.getElementById('d-why-section').style.display = 'none';
   document.getElementById('d-steps-section').style.display = 'none';
   document.getElementById('d-tips-section').style.display = 'none';
@@ -2584,6 +2707,7 @@ function showSimDetail(item) {
   document.getElementById('d-income-section').style.display = 'none';
   document.getElementById('d-telegram-section').style.display = 'none';
   document.getElementById('d-link-top').style.display = 'none';
+  document.getElementById('d-sim-cons').style.display = 'none';
 
   const perksSection = document.getElementById('d-perks-section');
   const perksEl = document.getElementById('d-perks');
@@ -2595,6 +2719,8 @@ function showSimDetail(item) {
 
   // SIM卡缺点（如有）- 淡蓝色渲染
   const simConsSection = document.getElementById('d-sim-cons');
+  simConsSection.querySelector('h3').textContent = '⚠️ 注意事项';
+  document.getElementById('d-sim-cons-content').className = 'bg-blue-50 border border-blue-200 rounded-2xl p-5 text-sm text-gray-800 leading-relaxed';
   if (item.cons && Array.isArray(item.cons) && item.cons.length > 0) {
     simConsSection.style.display = 'block';
     document.getElementById('d-sim-cons-content').innerHTML = item.cons.map(c =>
@@ -2612,7 +2738,7 @@ function showSimDetail(item) {
   linkEl.textContent = '立即办理 →';
   linkEl.style.display = 'block';
 
-  window._listScrollY = window.scrollY;
+  saveListScroll();
   document.getElementById('list-view').style.display = 'none';
   const detailEl = document.getElementById('detail-view');
   detailEl.style.display = 'block';
@@ -2639,6 +2765,7 @@ function showCryptoDetail(item) {
   document.getElementById('d-contact-section').style.display = 'none';
   document.getElementById('d-pubaccount-section').style.display = 'none';
   document.getElementById('d-desc-section').style.display = 'none';
+  document.getElementById('d-bank-intro-section').style.display = 'none';
   document.getElementById('d-why-section').style.display = 'none';
   document.getElementById('d-steps-section').style.display = 'none';
   document.getElementById('d-tips-section').style.display = 'none';
@@ -2647,6 +2774,7 @@ function showCryptoDetail(item) {
   document.getElementById('d-income-section').style.display = 'none';
   document.getElementById('d-telegram-section').style.display = 'none';
   document.getElementById('d-link-top').style.display = 'none';
+  document.getElementById('d-sim-cons').style.display = 'none';
 
   const perksSection = document.getElementById('d-perks-section');
   const perksEl = document.getElementById('d-perks');
@@ -2666,7 +2794,7 @@ function showCryptoDetail(item) {
   linkEl.textContent = '立即注册 →';
   linkEl.style.display = 'block';
 
-  window._listScrollY = window.scrollY;
+  saveListScroll();
   document.getElementById('list-view').style.display = 'none';
   const detailEl = document.getElementById('detail-view');
   detailEl.style.display = 'block';
@@ -2677,7 +2805,26 @@ function showCryptoDetail(item) {
   window.scrollTo(0, 0);
 }
 
-function showList() {
+function saveListScroll() {
+  const y = window.scrollY;
+  window._listScrollY = y;
+  try { sessionStorage.setItem('listScrollY', String(y)); } catch (e) {}
+}
+
+function restoreListScroll() {
+  let saved = window._listScrollY || 0;
+  try { saved = Number(sessionStorage.getItem('listScrollY')) || saved; } catch (e) {}
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      window.scrollTo(0, saved);
+      setTimeout(() => window.scrollTo(0, saved), 50);
+    });
+  });
+}
+
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+function showList(updateHistory = true) {
   const detailEl = document.getElementById('detail-view');
   detailEl.classList.add('page-exit');
   setTimeout(() => {
@@ -2685,8 +2832,8 @@ function showList() {
     detailEl.classList.remove('page-exit');
     const listEl = document.getElementById('list-view');
     listEl.style.display = 'block';
-    history.pushState('', document.title, window.location.pathname);
-    requestAnimationFrame(() => { requestAnimationFrame(() => { window.scrollTo(0, window._listScrollY || 0); }); });
+    if (updateHistory) history.pushState('', document.title, window.location.pathname);
+    restoreListScroll();
   }, 160);
 }
 
@@ -2787,7 +2934,7 @@ window.addEventListener('load', () => {
 });
 
 window.addEventListener('popstate', () => {
-  if (!window.location.hash) showList();
+  if (!window.location.hash) showList(false);
 });
 
 // 通知滚动
